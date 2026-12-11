@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.unityassetstudio",
+  "appName": "Asset Studio",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

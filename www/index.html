@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>Unity Asset Studio Mobile</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Unity Asset Studio</h1>
+  <label class="btn" for="f">📂 เปิดไฟล์</label>
+  <input id="f" type="file" multiple hidden>
+</header>
+<div id="status">เลือกไฟล์ .unity3d / .bundle / .assets / .resS (เลือกได้หลายไฟล์พร้อมกัน)</div>
+<div class="bar"><input id="q" type="search" placeholder="ค้นหาชื่อ asset…"><select id="t"><option value="">ทุกชนิด</option></select></div>
+<ul id="list"></ul>
+<div id="sheet" hidden><div class="card"><button id="x">✕</button><h2 id="dn"></h2><div id="di"></div><div id="dv"></div><div id="da"></div></div></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
